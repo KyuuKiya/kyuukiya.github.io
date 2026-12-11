@@ -72,10 +72,10 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 
 # Presentations 
 - **International Conferences**
+  <li><u><b>J. Qiu</b></u>, et al., "Study on Event Filtering for Compton Imaging in BNCT", <i>ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)</i>, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)</li>
   <details>
   <summary><a><b>Click to View More</b></a></summary> 
     <ul>
-      <li><u><b>J. Qiu</b></u>, et al., "Study on Event Filtering for Compton Imaging in BNCT", <i>ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)</i>, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Denoising Compton Image of 478 keV Prompt Gamma Rays using MLP-based Events Selection for Real-time In-vivo Dosimetry in BNCT", <i>AAIML2026 (International Conference on Advances in Artificial Intelligence and Machine Learning)</i>, Korakuen Campus, Chuo University, Japan, March 2026. (Poster)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Design of a Si/TlBr Semiconductor-based Compton Camera for Prompt Gamma-ray Imaging in Boron Neutron Capture Therapy", <i>IEEE Nuclear Science Symposium, Medical Imaging Conference, and Room Temperature Semiconductor Detectors Symposium</i>, Pacifico Yokohama North, Japan, November 2025. (Poster)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Ion Optical Design Technique of a Static Gantry System for Carbon-ion Radiotherapy using Genetic Algorithm", <i>AFAD2025 (Asian Forum for Accelerators and Detectors)</i>, Aobayama Campus, Tohoku University, Japan, June 2025. (Oral)</li>
@@ -85,10 +85,10 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
     </ul>
   </details>
 - **Domestic Conferences**
+  <li><u><b>J. Qiu</b></u>, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", <i>The 87th JSAP Autumn Meeting</i>, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)</li>
   <details>
   <summary><a><b>Click to View More</b></a></summary> 
     <ul>
-      <li><u><b>J. Qiu</b></u>, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", <i>The 87th JSAP Autumn Meeting</i>, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Compton Camera Image Denoising using Deep Learning-based Event Selection - Application to BNCT Prompt Gamma-ray Imaging -", <i>The 5th Meeting of Japanese Society for Quantum Medical Science</i>, Hospital Campus, Kyushu University, Japan, November 2025. (Poster) (In Japanese)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Basic design of Compton camera used for prompt gamma-ray imaging in boron neutron capture therapy", <i>The 86th JSAP Autumn Meeting</i>, Tempaku Campus, Meijo University, Japan, September 2025. (Oral) (In Japanese)</li>
       <li><u><b>J. Qiu</b></u>, et al., "Beam Optics Design of a Compact Static Gantry System for Fixed Multi-angle Heavy-ion Irradiation", <i>The 4th Meeting of Japanese Society for Quantum Medical Science</i>, National Institute of Radiological Sciences, National Institutes for Quantum Science and Technology, Japan, December 2024. (Poster) (In Japanese)</li>
@@ -97,10 +97,10 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
     </ul>
   </details>
 - **Seminars and Talks**
+  <li><u><b>J. Qiu</b></u>, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", <i>2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)</li>
   <details>
   <summary><a><b>Click to View More</b></a></summary>
     <ul>
-      <li><u><b>J. Qiu</b></u>, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", <i>2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)</li>
       <li><u><b>J. Qiu</b></u>, "Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy", <i>2025 Mixing Presentation A, Next Generation Researcher Development Project</i>, Online, June 2025. (In Japanese)</li>
       <li><u><b>J. Qiu</b></u>, "Beam Transport Study of a Compact Multi-angle Irradiation System for Heavy-ion Radiotherapy", <i>2024 Joint Seminar on Laboratory Rotation and Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Suita Campus, The University of Osaka, Japan, December 2024. (In Japanese)</li>
     </ul>
