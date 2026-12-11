@@ -62,22 +62,24 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 
 # Publications 
 - **Journal Articles**
-  - **<u>Jiye Qiu</u>**&#42;, Makoto Sakai&#42;, Caixun Zhang, Nikolaos Voulgaris, Shingo Tamaki, Sachie Kusaka, Isao Murata&#42;, "Improving Compton imaging of 478 keV prompt gamma-ray in boron neutron capture therapy with neural network-based event filtering: a simulation study", *Physics in Medicine and Biology*, vol. 71, no. 12, p. 125003, June 2026. doi: [10.1088/1361-6560/ae74ae](https://doi.org/10.1088/1361-6560/ae74ae)
-  - <u>Nikolaos Voulgaris</u>&#42;, **Jiye Qiu**, Shingo Tamaki, Sachie Kusaka, Isao Murata, "Simultaneous measurement of gamma-ray energy spectrum and dose in real-time up to 3 MeV with CsI(Tl) scintillator-based prototype monitor", *Radiation Measurements*, vol. 194, p. 107683, June 2026. doi: [10.1016/j.radmeas.2026.107683](https://doi.org/10.1016/j.radmeas.2026.107683)
-  - **<u>Jiye Qiu</u>**, Makoto Sakai&#42;, Nikolaos Voulgaris, Shingo Tamaki, Sachie Kusaka, Isao Murata&#42;, "Comprehensive design study of the Si/TlBr semiconductor-based Compton camera for 478 keV prompt gamma-ray imaging in boron neutron capture therapy", *Japanese Journal of Applied Physics*, vol. 64, no. 9, p. 097001, September 2025. doi: [10.35848/1347-4065/ae02d5](https://doi.org/10.35848/1347-4065/ae02d5)
-  - **<u>Jiye Qiu</u>**&#42;, Mitsuhiro Fukuda&#42;, Shotaro Matsui, Isao Murata, "Conceptual investigation of a static gantry system with multiple irradiation angles for carbon-ion radiotherapy: optimization strategy of beam optics", *Journal of Instrumentation*, vol. 20, no. 5, p. P05012, May 2025. doi: [10.1088/1748-0221/20/05/P05012](https://doi.org/10.1088/1748-0221/20/05/P05012)
-  - **<u>Jiye Qiu</u>**, Daisuke Hatano, Yulin Ge, Nikolaos Voulgaris, Kohei Sagara, Zhaopeng Qiao, Shingo Tamaki, Sachie Kusaka, Takushi Takata, Isao Murata&#42;, "Preliminary study of a compact epithermal neutron absolute flux intensity measurement system for real-time in-vivo dose monitoring in boron neutron capture therapy", *Radiation Measurements*, vol. 178, p. 107308, November 2024. doi: [10.1016/j.radmeas.2024.107308](https://doi.org/10.1016/j.radmeas.2024.107308)
+  - **<u>J. Qiu</u>**&#42;, M. Sakai&#42;, C. Zhang, N. Voulgaris, S. Tamaki, S. Kusaka, I. Murata&#42;, "Improving Compton imaging of 478 keV prompt gamma-ray in boron neutron capture therapy with neural network-based event filtering: a simulation study", *Physics in Medicine and Biology*, vol. 71, no. 12, p. 125003, June 2026. doi: [10.1088/1361-6560/ae74ae](https://doi.org/10.1088/1361-6560/ae74ae)
+  - <u>N. Voulgaris</u>&#42;, **J. Qiu**, S. Tamaki, S. Kusaka, I. Murata, "Simultaneous measurement of gamma-ray energy spectrum and dose in real-time up to 3 MeV with CsI(Tl) scintillator-based prototype monitor", *Radiation Measurements*, vol. 194, p. 107683, June 2026. doi: [10.1016/j.radmeas.2026.107683](https://doi.org/10.1016/j.radmeas.2026.107683)
+  - **<u>J. Qiu</u>**, M. Sakai&#42;, N. Voulgaris, S. Tamaki, S. Kusaka, I. Murata&#42;, "Comprehensive design study of the Si/TlBr semiconductor-based Compton camera for 478 keV prompt gamma-ray imaging in boron neutron capture therapy", *Japanese Journal of Applied Physics*, vol. 64, no. 9, p. 097001, September 2025. doi: [10.35848/1347-4065/ae02d5](https://doi.org/10.35848/1347-4065/ae02d5)
+  - **<u>J. Qiu</u>**&#42;, M. Fukuda&#42;, S. Matsui, I. Murata, "Conceptual investigation of a static gantry system with multiple irradiation angles for carbon-ion radiotherapy: optimization strategy of beam optics", *Journal of Instrumentation*, vol. 20, no. 5, p. P05012, May 2025. doi: [10.1088/1748-0221/20/05/P05012](https://doi.org/10.1088/1748-0221/20/05/P05012)
+  - **<u>J. Qiu</u>**, D. Hatano, Y. Ge, N. Voulgaris, K. Sagara, Z. Qiao, S. Tamaki, S. Kusaka, T. Takata, I. Murata&#42;, "Preliminary study of a compact epithermal neutron absolute flux intensity measurement system for real-time in-vivo dose monitoring in boron neutron capture therapy", *Radiation Measurements*, vol. 178, p. 107308, November 2024. doi: [10.1016/j.radmeas.2024.107308](https://doi.org/10.1016/j.radmeas.2024.107308)
 <p style="font-size:12px" align="right"><font color="#808080"><u>First Author</u>, Corresponding Author&#42;</font></p>
 
 # Presentations 
 - **International Conferences**
+  - **<u>J. Qiu</u>**, et al., "Study on Event Filtering for Compton Imaging in BNCT", *ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)*, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)
   - **<u>J. Qiu</u>**, et al., "Denoising Compton Image of 478 keV Prompt Gamma Rays using MLP-based Events Selection for Real-time In-vivo Dosimetry in BNCT", *AAIML2026 (International Conference on Advances in Artificial Intelligence and Machine Learning)*, Korakuen Campus, Chuo University, Japan, March 2026. (Poster)
   - **<u>J. Qiu</u>**, et al., "Design of a Si/TlBr Semiconductor-based Compton Camera for Prompt Gamma-ray Imaging in Boron Neutron Capture Therapy", *IEEE Nuclear Science Symposium, Medical Imaging Conference, and Room Temperature Semiconductor Detectors Symposium*, Pacifico Yokohama North, Japan, November 2025. (Poster)
   - **<u>J. Qiu</u>**, et al., "Ion Optical Design Technique of a Static Gantry System for Carbon-ion Radiotherapy using Genetic Algorithm", *AFAD2025 (Asian Forum for Accelerators and Detectors)*, Aobayama Campus, Tohoku University, Japan, June 2025. (Oral)
   - **<u>J. Qiu</u>**, et al., "Design of Si-TlBr Compton Camera Geometry using PHITS for Measuring Prompt Gamma-rays in BNCT", *PHITS Workshop at JAEA 2025*, JAEA Tokai Mirai Base, Japan, February 2025. (Poster)
   - **<u>J. Qiu</u>**, et al., "Experimental Investigation of a Compact Epi-thermal Neutron Flux Measurement System for Real-time Beam Monitoring in BNCT", *The 10th Japan-Korea Joint Meeting on Medical Physics*, Nagoya Congress Center, Japan, September 2024. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Design Study of Real‑time Absolute Epi‑thermal Neutron Flux Intensity Monitor using Scintillation Detectors", *Young Researchers’ BNCT Meeting 2022 (YBNCT‑2022)*, Virtual Meeting, November 2022. (Poster) [<a href="#" class="show-image" data-src="images/Jiye_Qiu_PosterCertificate.png">Image</a>]
+  - **<u>J. Qiu</u>**, et al., "Design Study of Real‑time Absolute Epi‑thermal Neutron Flux Intensity Monitor using Scintillation Detectors", *Young Researchers’ BNCT Meeting 2022 (YBNCT‑2022)*, Virtual Meeting, November 2022. (Poster) 
 - **Domestic Conferences**
+  - **<u>J. Qiu</u>**, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", *The 87th JSAP Autumn Meeting*, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)
   - **<u>J. Qiu</u>**, et al., "Compton Camera Image Denoising using Deep Learning-based Event Selection - Application to BNCT Prompt Gamma-ray Imaging -", *The 5th Meeting of Japanese Society for Quantum Medical Science*, Hospital Campus, Kyushu University, Japan, November 2025. (Poster) (In Japanese)
   - **<u>J. Qiu</u>**, et al., "Basic design of Compton camera used for prompt gamma-ray imaging in boron neutron capture therapy", *The 86th JSAP Autumn Meeting*, Tempaku Campus, Meijo University, Japan, September 2025. (Oral) (In Japanese)
   - **<u>J. Qiu</u>**, et al., "Beam Optics Design of a Compact Static Gantry System for Fixed Multi-angle Heavy-ion Irradiation", *The 4th Meeting of Japanese Society for Quantum Medical Science*, National Institute of Radiological Sciences, National Institutes for Quantum Science and Technology, Japan, December 2024. (Poster) (In Japanese)
@@ -102,15 +104,15 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
   - Bonus Research Expenses (The University of Osaka Next Generation Researcher Development Project), 2025 Mixing Presentation Session Chair, <font color="#800000">Institute for Transdisciplinary Graduate Degree Programs, The University of Osaka</font>, *<font color="#808080">2025.07</font>*
   - Travel Support, PHITS Workshop at JAEA 2025, <font color="#800000">Japan Atomic Energy Agency</font>, *<font color="#808080">2025.02</font>*
 - **Grants**
-  - **<u>Jiye Qiu</u>**, "Establishing a Novel Compton Camera for Real-time Dosimetry in Boron Neutron Capture Therapy", Grant-in-Aid for JSPS Fellows, Grants-in-Aid for Scientific Research, Japan Society for the Promotion of Science, *<font color="#808080">2026.04 - 2028.03</font>* (Grant Number [JP26KJ1609](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26KJ1609/))
-  - **<u>Jiye Qiu</u>**, "Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy", Research Expenses (The University of Osaka Next Generation Researcher Development Project), Support for Pioneering Research Initiated by the Next Generation, Japan Science and Technology Agency, *<font color="#808080">2024.04 - 2027.03</font>* (Grant Number JPMJSP2138)
+  - **<u>J. Qiu</u>**, "Establishing a Novel Compton Camera for Real-time Dosimetry in Boron Neutron Capture Therapy", Grant-in-Aid for JSPS Fellows, Grants-in-Aid for Scientific Research, Japan Society for the Promotion of Science, *<font color="#808080">2026.04 - 2028.03</font>* (Grant Number [JP26KJ1609](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26KJ1609/))
+  - **<u>J. Qiu</u>**, "Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy", Research Expenses (The University of Osaka Next Generation Researcher Development Project), Support for Pioneering Research Initiated by the Next Generation, Japan Science and Technology Agency, *<font color="#808080">2024.04 - 2027.03</font>* (Grant Number JPMJSP2138)
 <p style="font-size:12px" align="right"><font color="#808080"><u>Main Recipient</u></font></p>
 
 # Projects
 <div class='paper-box'><div class='paper-box-image'><img src='images/compton.png' oncontextmenu="return false;" draggable="false" alt="sym" height="400" width="600"></div>
 <div class='paper-box-text' markdown="1">
 - **Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy**
-  - *2024.04 - Now*
+  - *2024.04 - 2027.03*
   - Division of Sustainable Energy and Environmental Engineering, Graduate School of Engineering, The University of Osaka
   - Description: In boron neutron capture therapy (BNCT), it is necessary to know the difficult-to-determine boron concentration and neutron fluence for in-vivo dose evaluation. To address this problem, the measurement of 478 keV prompt gamma-rays from boron neutron capture reactions has been proposed. Compton cameras utilize incident gamma-rays which are Compton scattered in a scatterer detector followed by their photoelectric absorption by an absorber detector. Thus, we are developing a novel compton camera that can measure the 478 keV prompt gamma-rays precisely in high intensity neutron irradiation field for clinical BNCT. 
 </div>
@@ -175,11 +177,9 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 
 # Professional Memberships
 - [American Association of Physicists in Medicine](https://www.aapm.org/) (Associate-Student Member), *<font color="#808080">2024 - Now</font>*
-- [European Federation of Organisations for Medical Physics](https://www.efomp.org/) (Individual Associate Member), *<font color="#808080">2024 - Now</font>*
 - [Institute of Electrical and Electronics Engineers](https://www.ieee.org/) (Graduate Student Member), *<font color="#808080">2024 - Now</font>*
   - [IEEE Engineering in Medicine and Biology Society](https://www.embs.org/) (Graduate Student Member), *<font color="#808080">2024 - Now</font>*
   - [IEEE Nuclear and Plasma Sciences Society](http://www.ieee-npss.org/) (Graduate Student Member), *<font color="#808080">2024 - Now</font>*
-- [Particle Therapy Co-Operative Group](https://www.ptcog.site/) (Registrated Member), *<font color="#808080">2024 - Now</font>*
 - [Japan Society of Medical Physics](https://www.jsmp.org/) (Student Member), *<font color="#808080">2024 - Now</font>*
 - [Japanese Society for Quantum Medical Science](https://j-quams.org/) (Student Member), *<font color="#808080">2024 - Now</font>*
 - [The Japan Society of Applied Physics](https://www.jsap.or.jp/) (Graduate Student Member), *<font color="#808080">2024 - Now</font>*
@@ -189,14 +189,10 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 # Skills
 - **Languages**: Chinese (Native), Japanese (Fluent), English (Proficient)
 - **Coding and Programming**: Python, MATLAB, C++, Java, HTML, LaTeX
-- **Simulation and Modeling**: PHITS, Geant4, MAD-X, Opera-3D
+- **Simulation and Modeling**: PHITS, Geant4/GATE
 - **Medical Image Processing**: ImageJ, 3D Slicer, ITK
 - **Radiotherapy Treatment Planning**: RayStation, Eclipse
-- **Laboratory Skills**: Radiation Detectors, Oscilloscope, Spectrum Analysis (DppMCA)
-
-# Contact
-Division of Sustainable Energy and Environmental Engineering, Graduate School of Engineering, The University of Osaka<br>
-2-1 Yamadaoka, Suita, Osaka 565-0871, Japan<br>
+- **Laboratory Skills**: Radiation Detectors, Oscilloscope, Spectrum Analysis
 <br>
 
 <div id="viewer" style="
