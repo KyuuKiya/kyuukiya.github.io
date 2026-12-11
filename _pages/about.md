@@ -52,6 +52,7 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 - **Main Experience**
   - JSPS Doctoral Course Research Fellow, <font color="#800000">Division of Sustainable Energy and Environmental Engineering, Graduate School of Engineering, The University of Osaka</font>, *<font color="#808080">2026.04 - 2027.03</font>*
 - **Complementary Research Experience**
+  - QST Student Researcher, <font color="#800000">Department of Advanced Nuclear Medicine Sciences, Institute for Quantum Medical Science, National Institutes for Quantum Science and Technology</font>, *<font color="#808080">2026.05 - 2026.10</font>*
   - Research Assistant (Joint Research Project with *Toyota Radiation Research Institute*), <font color="#800000">Division of Sustainable Energy and Environmental Engineering, Graduate School of Engineering, The University of Osaka</font>, *<font color="#808080">2024.10 - 2026.03</font>*
   - Laboratory Rotation Student, <font color="#800000">Accelerator Research Division, Research Center for Nuclear Physics, The University of Osaka</font>, *<font color="#808080">2024.05 - 2024.08</font>*
   - Research Student, <font color="#800000">Department of Sustainable Energy and Environmental Engineering, School of Engineering, The University of Osaka</font>, *<font color="#808080">2021.10 - 2022.03</font>*
@@ -71,24 +72,39 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 
 # Presentations 
 - **International Conferences**
-  - **<u>J. Qiu</u>**, et al., "Study on Event Filtering for Compton Imaging in BNCT", *ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)*, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Denoising Compton Image of 478 keV Prompt Gamma Rays using MLP-based Events Selection for Real-time In-vivo Dosimetry in BNCT", *AAIML2026 (International Conference on Advances in Artificial Intelligence and Machine Learning)*, Korakuen Campus, Chuo University, Japan, March 2026. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Design of a Si/TlBr Semiconductor-based Compton Camera for Prompt Gamma-ray Imaging in Boron Neutron Capture Therapy", *IEEE Nuclear Science Symposium, Medical Imaging Conference, and Room Temperature Semiconductor Detectors Symposium*, Pacifico Yokohama North, Japan, November 2025. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Ion Optical Design Technique of a Static Gantry System for Carbon-ion Radiotherapy using Genetic Algorithm", *AFAD2025 (Asian Forum for Accelerators and Detectors)*, Aobayama Campus, Tohoku University, Japan, June 2025. (Oral)
-  - **<u>J. Qiu</u>**, et al., "Design of Si-TlBr Compton Camera Geometry using PHITS for Measuring Prompt Gamma-rays in BNCT", *PHITS Workshop at JAEA 2025*, JAEA Tokai Mirai Base, Japan, February 2025. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Experimental Investigation of a Compact Epi-thermal Neutron Flux Measurement System for Real-time Beam Monitoring in BNCT", *The 10th Japan-Korea Joint Meeting on Medical Physics*, Nagoya Congress Center, Japan, September 2024. (Poster)
-  - **<u>J. Qiu</u>**, et al., "Design Study of Real‑time Absolute Epi‑thermal Neutron Flux Intensity Monitor using Scintillation Detectors", *Young Researchers’ BNCT Meeting 2022 (YBNCT‑2022)*, Virtual Meeting, November 2022. (Poster) 
+  <details>
+  <summary><a><b>Click to View More</b></a></summary> 
+    <ul>
+      <li><u><b>J. Qiu</b></u>, et al., "Study on Event Filtering for Compton Imaging in BNCT", <i>ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)</i>, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Denoising Compton Image of 478 keV Prompt Gamma Rays using MLP-based Events Selection for Real-time In-vivo Dosimetry in BNCT", <i>AAIML2026 (International Conference on Advances in Artificial Intelligence and Machine Learning)</i>, Korakuen Campus, Chuo University, Japan, March 2026. (Poster)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Design of a Si/TlBr Semiconductor-based Compton Camera for Prompt Gamma-ray Imaging in Boron Neutron Capture Therapy", <i>IEEE Nuclear Science Symposium, Medical Imaging Conference, and Room Temperature Semiconductor Detectors Symposium</i>, Pacifico Yokohama North, Japan, November 2025. (Poster)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Ion Optical Design Technique of a Static Gantry System for Carbon-ion Radiotherapy using Genetic Algorithm", <i>AFAD2025 (Asian Forum for Accelerators and Detectors)</i>, Aobayama Campus, Tohoku University, Japan, June 2025. (Oral)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Design of Si-TlBr Compton Camera Geometry using PHITS for Measuring Prompt Gamma-rays in BNCT", <i>PHITS Workshop at JAEA 2025</i>, JAEA Tokai Mirai Base, Japan, February 2025. (Poster)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Experimental Investigation of a Compact Epi-thermal Neutron Flux Measurement System for Real-time Beam Monitoring in BNCT", <i>The 10th Japan-Korea Joint Meeting on Medical Physics</i>, Nagoya Congress Center, Japan, September 2024. (Poster)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Design Study of Real‑time Absolute Epi‑thermal Neutron Flux Intensity Monitor using Scintillation Detectors", <i>Young Researchers’ BNCT Meeting 2022 (YBNCT‑2022)</i>, Virtual Meeting, November 2022. (Poster)</li>
+    </ul>
+  </details>
 - **Domestic Conferences**
-  - **<u>J. Qiu</u>**, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", *The 87th JSAP Autumn Meeting*, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)
-  - **<u>J. Qiu</u>**, et al., "Compton Camera Image Denoising using Deep Learning-based Event Selection - Application to BNCT Prompt Gamma-ray Imaging -", *The 5th Meeting of Japanese Society for Quantum Medical Science*, Hospital Campus, Kyushu University, Japan, November 2025. (Poster) (In Japanese)
-  - **<u>J. Qiu</u>**, et al., "Basic design of Compton camera used for prompt gamma-ray imaging in boron neutron capture therapy", *The 86th JSAP Autumn Meeting*, Tempaku Campus, Meijo University, Japan, September 2025. (Oral) (In Japanese)
-  - **<u>J. Qiu</u>**, et al., "Beam Optics Design of a Compact Static Gantry System for Fixed Multi-angle Heavy-ion Irradiation", *The 4th Meeting of Japanese Society for Quantum Medical Science*, National Institute of Radiological Sciences, National Institutes for Quantum Science and Technology, Japan, December 2024. (Poster) (In Japanese)
-  - **<u>J. Qiu</u>**, et al., "Experimental Verification of a Real-time Epi-thermal Neutron Absolute Flux Intensity Measurement Technique using BNCT Therapeutic Neutron Field", *38th Workshop on Radiation Detectors and Their Uses*, Tsukuba Campus, High Energy Accelerator Research Organization (KEK), Japan, January 2024. (Oral) (In Japanese)
-  - **<u>J. Qiu</u>**, et al., "Experimental Study and Characterization of Neutron Scintillators containing Li-6 and B-10 for Neutron Detection in BNCT", *The 19th Congress on Neutron Capture Therapy*, Yokohama Symposia, Japan, July 2023. (Oral) (In Japanese)
+  <details>
+  <summary><a><b>Click to View More</b></a></summary> 
+    <ul>
+      <li><u><b>J. Qiu</b></u>, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", <i>The 87th JSAP Autumn Meeting</i>, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Compton Camera Image Denoising using Deep Learning-based Event Selection - Application to BNCT Prompt Gamma-ray Imaging -", <i>The 5th Meeting of Japanese Society for Quantum Medical Science</i>, Hospital Campus, Kyushu University, Japan, November 2025. (Poster) (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Basic design of Compton camera used for prompt gamma-ray imaging in boron neutron capture therapy", <i>The 86th JSAP Autumn Meeting</i>, Tempaku Campus, Meijo University, Japan, September 2025. (Oral) (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Beam Optics Design of a Compact Static Gantry System for Fixed Multi-angle Heavy-ion Irradiation", <i>The 4th Meeting of Japanese Society for Quantum Medical Science</i>, National Institute of Radiological Sciences, National Institutes for Quantum Science and Technology, Japan, December 2024. (Poster) (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Experimental Verification of a Real-time Epi-thermal Neutron Absolute Flux Intensity Measurement Technique using BNCT Therapeutic Neutron Field", <i>38th Workshop on Radiation Detectors and Their Uses</i>, Tsukuba Campus, High Energy Accelerator Research Organization (KEK), Japan, January 2024. (Oral) (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, et al., "Experimental Study and Characterization of Neutron Scintillators containing Li-6 and B-10 for Neutron Detection in BNCT", <i>The 19th Congress on Neutron Capture Therapy</i>, Yokohama Symposia, Japan, July 2023. (Oral) (In Japanese)</li>
+    </ul>
+  </details>
 - **Seminars and Talks**
-  - **<u>J. Qiu</u>**, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", *2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics*, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)
-  - **<u>J. Qiu</u>**, "Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy", *2025 Mixing Presentation A, Next Generation Researcher Development Project*, Online, June 2025. (In Japanese)
-  - **<u>J. Qiu</u>**, "Beam Transport Study of a Compact Multi-angle Irradiation System for Heavy-ion Radiotherapy", *2024 Joint Seminar on Laboratory Rotation and Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics*, Suita Campus, The University of Osaka, Japan, December 2024. (In Japanese)
+  <details>
+  <summary><a><b>Click to View More</b></a></summary>
+    <ul>
+      <li><u><b>J. Qiu</b></u>, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", <i>2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, "Establishment of a Novel Compton Camera for Dosimetry Application in Boron Neutron Capture Therapy", <i>2025 Mixing Presentation A, Next Generation Researcher Development Project</i>, Online, June 2025. (In Japanese)</li>
+      <li><u><b>J. Qiu</b></u>, "Beam Transport Study of a Compact Multi-angle Irradiation System for Heavy-ion Radiotherapy", <i>2024 Joint Seminar on Laboratory Rotation and Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Suita Campus, The University of Osaka, Japan, December 2024. (In Japanese)</li>
+    </ul>
+  </details>
 <p style="font-size:12px" align="right"><font color="#808080"><u>Presenter</u></font></p>
 
 # Achievements
