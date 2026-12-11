@@ -72,7 +72,7 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
 
 # Presentations 
 - **International Conferences**
-    <li><u><b>J. Qiu</b></u>, et al., "Study on Event Filtering for Compton Imaging in BNCT", <i>ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)</i>, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)</li>
+  - <u><b>J. Qiu</b></u>, et al., "Study on Event Filtering for Compton Imaging in BNCT", <i>ICNTRM2026 (29th International Conference on Nuclear Tracks and Radiation Measurements)</i>, Integrated Research Center, Kobe University, Japan, August 2026. (Poster)
   <details>
   <summary><a><b>Click to View More</b></a></summary> 
     <ul>
@@ -85,7 +85,7 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
     </ul>
   </details>
 - **Domestic Conferences**
-    <li><u><b>J. Qiu</b></u>, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", <i>The 87th JSAP Autumn Meeting</i>, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)</li>
+  - <u><b>J. Qiu</b></u>, et al., "Scattering Angle-based Compton Camera Event Selection for Enhancing Real-time Prompt Gamma-ray Imaging in BNCT", <i>The 87th JSAP Autumn Meeting</i>, Sapporo Campus, Hokkaido University, September 2026. (Oral) (In Japanese)
   <details>
   <summary><a><b>Click to View More</b></a></summary> 
     <ul>
@@ -97,7 +97,7 @@ Research Keywords: Medical Physics, Radiation Measurement, Particle Therapy, Med
     </ul>
   </details>
 - **Seminars and Talks**
-    <li><u><b>J. Qiu</b></u>, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", <i>2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)</li>
+  - <u><b>J. Qiu</b></u>, "Applications and Implementations of High Performance Computing Techniques for Scientific Computations", <i>2026 Seminar on Internship, Honors Program for Graduate Schools in Science, Engineering and Informatics</i>, Toyonaka Campus, The University of Osaka, Japan, April 2026. (In Japanese)
   <details>
   <summary><a><b>Click to View More</b></a></summary>
     <ul>
